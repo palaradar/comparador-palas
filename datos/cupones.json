@@ -1,26 +1,18 @@
 [
  {
   "tienda": "time2padel",
-  "codigo": "NEWT2P",
-  "descripcion": "Código promocional publicado en la web de la tienda",
-  "texto": "r directamente al contenido ¡Estrenamos nueva web! Consigue un Descuento Extra. Código: NEWT2P Time2Pade",
+  "codigo": "T2PCYBER",
+  "descripcion": "5 % de descuento",
+  "texto": "| Time2Padel Ir directamente al contenido 5% de descuento Extra en CYBER WEEK. Código: T2PCYBER Time2Pade",
   "origen": "automatico",
-  "detectado": "2026-11-30T08:22+00:00"
+  "detectado": "2026-12-01T02:09+00:00"
  },
  {
   "tienda": "padelmarket",
-  "codigo": "BLACK20",
-  "descripcion": "20 % de descuento",
-  "texto": "Español Español Inglés Ir directamente al contenido ➜] SUPER BLACK: 20% EXTRA. Código: BLACK20 📢❗🚨 ⭐ Exc",
-  "origen": "automatico",
-  "detectado": "2026-11-30T08:22+00:00"
- },
- {
-  "tienda": "padelmarket",
-  "codigo": "BLACK15",
+  "codigo": "CYBER15",
   "descripcion": "15 % de descuento",
-  "texto": "digo: BLACK20 📢❗🚨 ⭐ Excelente 4,3/5 en Trustpilot ⭐ ➜] BLACK FRIDAY: 15% EXTRA. Código: BLACK15 📢❗🚨 ⭐ Exc",
+  "texto": "s Español Español Inglés Ir directamente al contenido ➜] CYBER DAYS: 15% EXTRA. Código: CYBER15 📢❗🚨 ⭐ Exc",
   "origen": "automatico",
-  "detectado": "2026-11-30T08:22+00:00"
+  "detectado": "2026-12-01T02:09+00:00"
  }
 ]

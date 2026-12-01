@@ -30,8 +30,8 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -63,10 +63,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -97,10 +97,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -136,7 +136,7 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11"
+   "padeliberico": "2026-12"
   }
  },
  {
@@ -167,10 +167,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -206,8 +206,8 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -238,10 +238,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -275,7 +275,7 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11"
+   "padeliberico": "2026-12"
   }
  },
  {
@@ -308,10 +308,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "time2padel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "time2padel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -342,10 +342,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -378,9 +378,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -416,7 +416,7 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11"
+   "padeliberico": "2026-12"
   }
  },
  {
@@ -445,15 +445,16 @@
   "imagen_origen": "https://www.padelnuestro.com/media/catalog/product/1/2/120910-pala-bullpadel-vertex-05-494395-1200x1200-1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=220&width=220&canvas=220:220",
   "urls": {
    "padelnuestro": "https://www.padelnuestro.com/bullpadel-vertex-05",
-   "time2padel": "https://www.time2padel.com/es/palas-de-padel/28832-bullpadel-vertex-05-bullpadel-8445402973996.html"
+   "time2padel": "https://www.time2padel.com/es/palas-de-padel/28832-bullpadel-vertex-05-bullpadel-8445402973996.html",
+   "padelmarket": "https://padelmarket.com/products/bullpadel-vertex-05-2026-juan-tello-pala"
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
+   "zonadepadel": "2026-12",
    "time2padel": "2026-10",
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -490,8 +491,8 @@
   "alta": "2026-10-13",
   "urls_descartadas": {
    "padeliberico": "2026-10",
-   "zonadepadel": "2026-11",
-   "time2padel": "2026-11"
+   "zonadepadel": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -523,10 +524,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -558,11 +559,11 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -591,11 +592,11 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -626,10 +627,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -660,10 +661,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -694,11 +695,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -729,10 +730,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -765,9 +766,9 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -801,9 +802,9 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10",
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -838,8 +839,8 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -870,11 +871,11 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelpoint": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelpoint": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -906,10 +907,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -942,9 +943,9 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -976,10 +977,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1015,7 +1016,7 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1044,11 +1045,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1081,9 +1082,9 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1117,10 +1118,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1154,10 +1155,10 @@
   },
   "alta": "2026-10-12",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
    "padelmarket": "2026-10",
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1188,10 +1189,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1224,9 +1225,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1260,10 +1261,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
    "padelmarket": "2026-10",
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1295,10 +1296,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
    "padelmarket": "2026-10",
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1330,10 +1331,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1368,8 +1369,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -1403,9 +1404,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -1440,8 +1441,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
    "padelmarket": "2026-10"
   }
  },
@@ -1477,8 +1478,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -1509,11 +1510,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1548,8 +1549,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1584,7 +1585,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10"
   }
  },
@@ -1619,7 +1620,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11"
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -1650,10 +1651,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1684,11 +1685,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1719,10 +1720,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1754,9 +1755,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1787,11 +1788,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1826,7 +1827,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11"
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -1857,10 +1858,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1892,10 +1893,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1925,10 +1926,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -1960,10 +1961,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -1997,9 +1998,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -2033,10 +2034,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padeliberico": "2026-11",
-   "padelpoint": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padeliberico": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2071,8 +2072,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2103,10 +2104,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2137,11 +2138,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2174,9 +2175,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -2209,10 +2210,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2247,9 +2248,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2280,10 +2281,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2316,10 +2317,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2353,7 +2354,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11"
+   "padeliberico": "2026-12"
   }
  },
  {
@@ -2385,11 +2386,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2420,11 +2421,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2456,10 +2457,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2493,9 +2494,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -2525,10 +2526,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2562,9 +2563,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -2596,11 +2597,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2631,10 +2632,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2669,7 +2670,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11"
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -2703,10 +2704,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2740,9 +2741,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2774,10 +2775,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2812,7 +2813,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11"
+   "padeliberico": "2026-12"
   }
  },
  {
@@ -2844,11 +2845,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -2879,10 +2880,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2913,10 +2914,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2952,8 +2953,8 @@
   "urls_descartadas": {
    "padeliberico": "2026-10",
    "padelmarket": "2026-10",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -2989,7 +2990,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelpoint": "2026-11"
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3024,7 +3025,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10"
   }
  },
@@ -3057,10 +3058,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3095,8 +3096,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -3126,11 +3127,11 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3164,9 +3165,9 @@
   "alta": "2026-10-13",
   "urls_descartadas": {
    "padeliberico": "2026-10",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3199,10 +3200,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3234,11 +3235,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3269,10 +3270,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3305,9 +3306,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3340,10 +3341,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3377,8 +3378,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -3411,10 +3412,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3450,7 +3451,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "zonadepadel": "2026-11"
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -3484,10 +3485,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3518,11 +3519,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3554,11 +3555,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3592,9 +3593,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -3628,8 +3629,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -3661,10 +3662,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3695,10 +3696,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3730,9 +3731,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3764,10 +3765,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3798,11 +3799,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3836,8 +3837,8 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3868,10 +3869,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3905,9 +3906,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -3941,10 +3942,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -3977,10 +3978,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4011,10 +4012,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4047,9 +4048,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -4082,9 +4083,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -4118,9 +4119,9 @@
   "alta": "2026-10-13",
   "urls_descartadas": {
    "padeliberico": "2026-10",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4155,7 +4156,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11"
+   "padelmarket": "2026-12"
   }
  },
  {
@@ -4189,9 +4190,9 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4220,11 +4221,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4256,10 +4257,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padeliberico": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "padeliberico": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4290,11 +4291,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4328,9 +4329,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12"
   }
  },
  {
@@ -4364,9 +4365,9 @@
   "alta": "2026-10-13",
   "urls_descartadas": {
    "padeliberico": "2026-10",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4398,10 +4399,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4434,10 +4435,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4470,10 +4471,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-10",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4507,9 +4508,9 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4542,10 +4543,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4578,10 +4579,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4589,7 +4590,7 @@
   "nombre": "Nox Pro Cup Light Miguel Lamperti 2027",
   "marca": "Nox",
   "popularidad": 110,
-  "ean": null,
+  "ean": "8435778915805",
   "caracteristicas": {
    "Marca": "Nox",
    "Color 2": "Blanco, Rosa",
@@ -4609,15 +4610,16 @@
   },
   "imagen_origen": "https://www.padelnuestro.com/media/catalog/product/1/6/162317-pala-nox-ml10-pro-cup-light-by-miguel-lamperti-papcupli27-1500x1500-1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=220&width=220&canvas=220:220",
   "urls": {
-   "padelnuestro": "https://www.padelnuestro.com/nox-pro-cup-light-miguel-lamperti-162317-p"
+   "padelnuestro": "https://www.padelnuestro.com/nox-pro-cup-light-miguel-lamperti-162317-p",
+   "padelmarket": "https://padelmarket.com/products/nox-ml10-pro-cup-light-2027-by-miguel-lamperti-pala"
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
+   "padeliberico": "2026-12",
    "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4649,10 +4651,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4685,10 +4687,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4721,10 +4723,10 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4756,10 +4758,10 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4791,9 +4793,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4824,11 +4826,11 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4862,9 +4864,9 @@
   },
   "alta": "2026-10-19",
   "urls_descartadas": {
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  },
  {
@@ -4898,9 +4900,9 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "padelpoint": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4934,9 +4936,9 @@
   "alta": "2026-10-13",
   "urls_descartadas": {
    "padeliberico": "2026-10",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11"
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12"
   }
  },
  {
@@ -4972,7 +4974,7 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11"
+   "padeliberico": "2026-12"
   }
  },
  {
@@ -5003,11 +5005,11 @@
   },
   "alta": "2026-10-13",
   "urls_descartadas": {
-   "padeliberico": "2026-11",
-   "padelmarket": "2026-11",
-   "zonadepadel": "2026-11",
-   "padelpoint": "2026-11",
-   "time2padel": "2026-11"
+   "padeliberico": "2026-12",
+   "padelmarket": "2026-12",
+   "zonadepadel": "2026-12",
+   "padelpoint": "2026-12",
+   "time2padel": "2026-12"
   }
  }
 ]
