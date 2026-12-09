@@ -1,11 +1,11 @@
 [
  {
   "tienda": "time2padel",
-  "codigo": "T2PCYBER",
+  "codigo": "T2PXMAS",
   "descripcion": "5 % de descuento",
-  "texto": "| Time2Padel Ir directamente al contenido 5% de descuento Extra en CYBER WEEK. Código: T2PCYBER Time2Pade",
+  "texto": "rectamente al contenido 5% de descuento Extra en tus compras superiores a 120€. Código: T2PXMAS Time2Pade",
   "origen": "automatico",
-  "detectado": "2026-12-08T18:26+00:00"
+  "detectado": "2026-12-09T11:24+00:00"
  },
  {
   "tienda": "padelmarket",
@@ -13,6 +13,6 @@
   "descripcion": "15 % de descuento",
   "texto": "s Español Español Inglés Ir directamente al contenido ➜] CYBER DAYS: 15% EXTRA. Código: CYBER15 📢❗🚨 ⭐ Exc",
   "origen": "automatico",
-  "detectado": "2026-12-08T18:26+00:00"
+  "detectado": "2026-12-09T11:24+00:00"
  }
 ]
