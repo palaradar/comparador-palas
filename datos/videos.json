@@ -1,7 +1,7 @@
 {
  "_cuota": {
   "fecha": "2026-12-13",
-  "busquedas": 41
+  "busquedas": 67
  },
  "nox-at10-genius-18k-alum-by-agustin-tapia-2025": {
   "buscado": "2026-12-12",
@@ -927,7 +927,7 @@
   "buscado": "2026-12-12",
   "videos": []
  },
- "_actualizado": "2026-12-13T04:31+00:00",
+ "_actualizado": "2026-12-13T21:37+00:00",
  "babolat-technical-veron-2025": {
   "buscado": "2026-12-13",
   "videos": [
@@ -971,7 +971,7 @@
   "videos": []
  },
  "black-crown-hurricane-comfort-4-0": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "head-extreme-pro-2025": {
@@ -1095,7 +1095,7 @@
   "videos": []
  },
  "bullpadel-vertex-04-25-mujer": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "babolat-viper-juan-lebron-3-1": {
@@ -1111,31 +1111,23 @@
   ]
  },
  "adidas-metalbone-3-4-2025-ale-galan": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
    {
     "id": "1IzKF9tc8mY",
     "titulo": "Adidas METALBONE 3.4 HRD 2025 de Ale GALÁN ¿Es la MEJOR Metalbone? #padel",
     "canal": "Probando Palas",
     "fecha": "2025-05-19",
-    "vistas": 39161
+    "vistas": 40432
    }
   ]
  },
  "wilson-endure-v1": {
-  "buscado": "2026-11-13",
-  "videos": [
-   {
-    "id": "CkJZEA5Rd1g",
-    "titulo": "Wilson Endure V1 vs LS – Steve’s On‑Court Verdict (Advanced Racket Test)",
-    "canal": "PADEL WORLD",
-    "fecha": "2026-06-24",
-    "vistas": 3099
-   }
-  ]
+  "buscado": "2026-12-13",
+  "videos": []
  },
  "head-gravity-team-light-2024": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "bullpadel-xplo-tf-2024": {
@@ -1147,61 +1139,68 @@
   "videos": []
  },
  "black-crown-gladius-force": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "head-speed-pro-2023": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
    {
     "id": "7ucRsFAxPhg",
     "titulo": "Head Speed Pro: Review (Eng Subs). Una pala potente che strizza l’occhio ai giocatori di destra",
     "canal": "Padel Review",
     "fecha": "2025-01-11",
-    "vistas": 21022
+    "vistas": 21644
    },
    {
     "id": "2aNbQZyZMEk",
     "titulo": "Head Speed Pro: review. Potenza, uscita di palla ed a €175 da provare assolutamente",
     "canal": "Padel Review",
     "fecha": "2023-11-03",
-    "vistas": 24912
+    "vistas": 25027
    }
   ]
  },
  "bullpadel-hack-05-27": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
    {
-    "id": "7XVu_7bT7x8",
-    "titulo": "Lo primero que le QUITO a la HACK 05",
-    "canal": "Setup Padel | Mario Pazos",
-    "fecha": "2026-10-25",
-    "vistas": 6159
+    "id": "RjgTdyVlJIM",
+    "titulo": "BULLPADEL HACK 05 2027 | Review y Sensaciones",
+    "canal": "Hotel Palas | La Suite del Padel",
+    "fecha": "2026-11-25",
+    "vistas": 3634
    },
    {
-    "id": "m91-pbbRp9U",
-    "titulo": "PAQUITO SOBRE SU NUEVA HACK 05 // #padel #shorts #fyp",
-    "canal": "Dani 13",
-    "fecha": "2026-09-21",
-    "vistas": 45005
+    "id": "_4fLHWhRyCQ",
+    "titulo": "Bullpadel Hack 05 Review 🎾 | Is This the Ultimate Power Padel Racket?",
+    "canal": "pdhsports",
+    "fecha": "2026-09-23",
+    "vistas": 6403
+   },
+   {
+    "id": "R-En_QhaZ_Q",
+    "titulo": "Bullpadel Hack 05 2027 Review",
+    "canal": "Padel Reviews",
+    "fecha": "2026-09-24",
+    "vistas": 2074
    }
   ]
  },
  "babolat-alioth-mini-junior-azul-amarillo": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "black-crown-piton-14": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "vairo-black-karbon-speed": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "head-speed-team-2025": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "siux-trilogy-elite-6": {
@@ -1209,7 +1208,7 @@
   "videos": []
  },
  "nox-ultimate-gris-azul": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "babolat-technical-viper-soft-3-0": {
@@ -1239,32 +1238,25 @@
   ]
  },
  "vairo-grapheno-confort": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "starvie-raptor": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
    {
     "id": "K5vlxpTWTtk",
     "titulo": "¿Es la STARVIE RAPTOR + 2026 la GRAN SORPRESA del año?",
     "canal": "Probando Palas",
     "fecha": "2026-06-08",
-    "vistas": 8337
+    "vistas": 9338
    },
    {
-    "id": "OEE5bwIG8Lg",
-    "titulo": "Starvie Raptor+: Recensione | Un punto dolce che sorprende",
-    "canal": "Padel Review",
-    "fecha": "2026-06-08",
-    "vistas": 2641
-   },
-   {
-    "id": "qRj33v1DaOM",
-    "titulo": "Starvie RAPTOR 2025 | Diversamente Raptor!",
+    "id": "AQ16IBc67Tk",
+    "titulo": "STARVIE RAPTOR+ 2027: È TORNATA LA VERA RAPTOR?",
     "canal": "Fabio Ferro",
-    "fecha": "2024-11-17",
-    "vistas": 7961
+    "fecha": "2026-09-29",
+    "vistas": 12289
    }
   ]
  },
@@ -1273,21 +1265,21 @@
   "videos": []
  },
  "adidas-adipower-multiweight-3-3": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
    {
     "id": "VGMV7Dx4X3U",
     "titulo": "2024 adidas Adipower Multiweight 3.3 Review",
     "canal": "Virgin Active Padel Club ZA",
     "fecha": "2024-01-24",
-    "vistas": 14287
+    "vistas": 14400
    },
    {
     "id": "ht_49rS50DQ",
     "titulo": "Adidas Adipower Multiweight 3.3 2024 Review",
     "canal": "Padel Reviews",
     "fecha": "2025-01-06",
-    "vistas": 1247
+    "vistas": 1275
    }
   ]
  },
@@ -1300,32 +1292,32 @@
   "videos": []
  },
  "bullpadel-vertex-05-light-premier-padel-26-mujer": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "head-gravity-pro-2024": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
-   {
-    "id": "zsg8Fg6tJqQ",
-    "titulo": "Head Gravity Pro 2024 Review",
-    "canal": "Padel Reviews",
-    "fecha": "2024-12-24",
-    "vistas": 1846
-   },
    {
     "id": "qB1Y-ktkP6E",
     "titulo": "Head GRAVITY PRO 2024: Recensione (ENG SUBS). Controllo, punto dolce e super effetti..ma la gomma…",
     "canal": "Padel Review",
     "fecha": "2024-09-25",
-    "vistas": 19825
+    "vistas": 20222
+   },
+   {
+    "id": "HU9GTIIk0bk",
+    "titulo": "Head Gravity Pro: questa volta proprio NO",
+    "canal": "Simone Mazzola Padel ",
+    "fecha": "2024-11-10",
+    "vistas": 4992
    },
    {
     "id": "nKxZCGx1pA0",
     "titulo": "HEAD Gravity Pro 2024 Padelschläger Bewertung – Kontrolle für mittleres & fortgeschrittenes Niveau",
     "canal": "SchlägerCheck",
     "fecha": "2026-02-03",
-    "vistas": 317
+    "vistas": 393
    }
   ]
  },
@@ -1334,65 +1326,65 @@
   "videos": []
  },
  "babolat-counter-vertuo-2025": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "nox-at10-genius-18k-alum-buenos-aires-edition-by-agustin-tapia": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "dunlop-galaxy": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "head-extreme-motion-2026": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
-   {
-    "id": "QirXxTczHbM",
-    "titulo": "Head Extreme Motion: Review In English | This padel racket is a little gem",
-    "canal": "PADELREVIEW ENG",
-    "fecha": "2026-11-12",
-    "vistas": 831
-   },
    {
     "id": "1hgLwW9SRCg",
     "titulo": "Review HEAD EXTREME Motion 2026 PAULA JOSEMARIA | By Padel Market",
     "canal": "Padel Market",
     "fecha": "2025-12-17",
-    "vistas": 139359
+    "vistas": 148459
+   },
+   {
+    "id": "QirXxTczHbM",
+    "titulo": "Head Extreme Motion: Review In English | This padel racket is a little gem",
+    "canal": "PADELREVIEW ENG",
+    "fecha": "2026-11-12",
+    "vistas": 4895
    },
    {
     "id": "Hw9IyGffFKg",
     "titulo": "Review : Head Extreme Motion 2026, pala POLIVALENTE ",
     "canal": "El chini consejo",
     "fecha": "2025-10-10",
-    "vistas": 4313
+    "vistas": 4567
    }
   ]
  },
  "drop-shot-axion-comfort-2025": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "black-crown-piton-blue": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "head-coello-team-2026": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": [
    {
     "id": "e0tltFLnHnM",
     "titulo": "HEAD Coello Team 2026 Review | Easy Power & Comfort",
     "canal": "Padel Smash TV",
     "fecha": "2026-07-27",
-    "vistas": 63412
+    "vistas": 63796
    }
   ]
  },
  "bullpadel-flow-legend-mujer": {
-  "buscado": "2026-11-13",
+  "buscado": "2026-12-13",
   "videos": []
  },
  "adidas-metalbone-hrd-2026": {
